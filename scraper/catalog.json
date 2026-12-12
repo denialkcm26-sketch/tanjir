@@ -1,0 +1,901 @@
+{
+ "products": [
+  {
+   "id": "luk",
+   "bs": "Crveni luk",
+   "en": "Onion",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "bluk",
+   "bs": "Bijeli luk",
+   "en": "Garlic",
+   "cat": "veg",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "krompir",
+   "bs": "Krompir",
+   "en": "Potatoes",
+   "cat": "veg",
+   "pack": 2000,
+   "unit": "g"
+  },
+  {
+   "id": "mrkva",
+   "bs": "Mrkva",
+   "en": "Carrots",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "paradajz",
+   "bs": "Paradajz",
+   "en": "Tomatoes",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "paprika",
+   "bs": "Paprika",
+   "en": "Peppers",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "krastavac",
+   "bs": "Krastavac",
+   "en": "Cucumber",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "kupus",
+   "bs": "Kupus",
+   "en": "Cabbage",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "salata",
+   "bs": "Zelena salata",
+   "en": "Lettuce",
+   "cat": "veg",
+   "pack": 300,
+   "unit": "g"
+  },
+  {
+   "id": "tikvica",
+   "bs": "Tikvica",
+   "en": "Zucchini",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "patlidzan",
+   "bs": "Patlidžan",
+   "en": "Eggplant",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "sampinjoni",
+   "bs": "Šampinjoni",
+   "en": "Mushrooms",
+   "cat": "veg",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "brokula",
+   "bs": "Brokula",
+   "en": "Broccoli",
+   "cat": "veg",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "limun",
+   "bs": "Limun",
+   "en": "Lemons",
+   "cat": "veg",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "persun",
+   "bs": "Peršun",
+   "en": "Parsley",
+   "cat": "veg",
+   "pack": 1,
+   "unit": "pc"
+  },
+  {
+   "id": "jabuka",
+   "bs": "Jabuke",
+   "en": "Apples",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "banana",
+   "bs": "Banane",
+   "en": "Bananas",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "piletina",
+   "bs": "Piletina cijela",
+   "en": "Whole chicken",
+   "cat": "meat",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "file",
+   "bs": "Pileći file",
+   "en": "Chicken breast",
+   "cat": "meat",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "batak",
+   "bs": "Pileći batak",
+   "en": "Chicken drumsticks",
+   "cat": "meat",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "mljeveno",
+   "bs": "Mljevena junetina",
+   "en": "Minced beef",
+   "cat": "meat",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "junetina",
+   "bs": "Junetina bez kosti",
+   "en": "Beef, boneless",
+   "cat": "meat",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "svinjetina",
+   "bs": "Svinjski kotlet",
+   "en": "Pork chops",
+   "cat": "meat",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "sunka",
+   "bs": "Pileća prsa u ovitku",
+   "en": "Chicken ham",
+   "cat": "meat",
+   "pack": 150,
+   "unit": "g"
+  },
+  {
+   "id": "sudzuk",
+   "bs": "Sudžuk",
+   "en": "Beef sudžuk",
+   "cat": "meat",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "pastrmka",
+   "bs": "Pastrmka",
+   "en": "Trout",
+   "cat": "fish",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "oslic",
+   "bs": "Oslić smrznuti",
+   "en": "Hake, frozen",
+   "cat": "fish",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "tuna",
+   "bs": "Tuna u konzervi",
+   "en": "Canned tuna",
+   "cat": "fish",
+   "pack": 160,
+   "unit": "g"
+  },
+  {
+   "id": "mlijeko",
+   "bs": "Mlijeko 2,8%",
+   "en": "Milk",
+   "cat": "dairy",
+   "pack": 1000,
+   "unit": "ml"
+  },
+  {
+   "id": "jogurt",
+   "bs": "Jogurt",
+   "en": "Yogurt",
+   "cat": "dairy",
+   "pack": 1000,
+   "unit": "ml"
+  },
+  {
+   "id": "pavlaka",
+   "bs": "Kisela pavlaka",
+   "en": "Sour cream",
+   "cat": "dairy",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "kajmak",
+   "bs": "Kajmak",
+   "en": "Kajmak",
+   "cat": "dairy",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "tvrdisir",
+   "bs": "Tvrdi sir",
+   "en": "Hard cheese",
+   "cat": "dairy",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "bijelisir",
+   "bs": "Bijeli sir",
+   "en": "White cheese",
+   "cat": "dairy",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "mladisir",
+   "bs": "Mladi sir",
+   "en": "Cottage cheese",
+   "cat": "dairy",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "mozzarella",
+   "bs": "Mozzarella",
+   "en": "Mozzarella",
+   "cat": "dairy",
+   "pack": 125,
+   "unit": "g"
+  },
+  {
+   "id": "puter",
+   "bs": "Puter",
+   "en": "Butter",
+   "cat": "dairy",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "jaja",
+   "bs": "Jaja (10)",
+   "en": "Eggs",
+   "cat": "dairy",
+   "pack": 10,
+   "unit": "pc"
+  },
+  {
+   "id": "hljeb",
+   "bs": "Hljeb polubijeli",
+   "en": "Bread",
+   "cat": "bak",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "jufka",
+   "bs": "Kore za pitu",
+   "en": "Filo pastry",
+   "cat": "bak",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "tortilja",
+   "bs": "Tortilje",
+   "en": "Tortillas",
+   "cat": "bak",
+   "pack": 6,
+   "unit": "pc"
+  },
+  {
+   "id": "brasno",
+   "bs": "Brašno T-500",
+   "en": "Flour",
+   "cat": "dry",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "riza",
+   "bs": "Riža",
+   "en": "Rice",
+   "cat": "dry",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "tjestenina",
+   "bs": "Tjestenina",
+   "en": "Pasta",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "spageti",
+   "bs": "Špageti",
+   "en": "Spaghetti",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "zob",
+   "bs": "Zobene pahuljice",
+   "en": "Oats",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "grah",
+   "bs": "Grah tetovac",
+   "en": "Dry beans",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "socivo",
+   "bs": "Sočivo",
+   "en": "Lentils",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "palenta",
+   "bs": "Kukuruzno brašno",
+   "en": "Cornmeal",
+   "cat": "dry",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "secer",
+   "bs": "Šećer",
+   "en": "Sugar",
+   "cat": "dry",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "ulje",
+   "bs": "Ulje suncokretovo",
+   "en": "Sunflower oil",
+   "cat": "dry",
+   "pack": 1000,
+   "unit": "ml"
+  },
+  {
+   "id": "maslinovo",
+   "bs": "Maslinovo ulje",
+   "en": "Olive oil",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "ml"
+  },
+  {
+   "id": "med",
+   "bs": "Med",
+   "en": "Honey",
+   "cat": "dry",
+   "pack": 450,
+   "unit": "g"
+  },
+  {
+   "id": "dzem",
+   "bs": "Džem",
+   "en": "Jam",
+   "cat": "dry",
+   "pack": 370,
+   "unit": "g"
+  },
+  {
+   "id": "orasi",
+   "bs": "Orasi",
+   "en": "Walnuts",
+   "cat": "dry",
+   "pack": 200,
+   "unit": "g"
+  },
+  {
+   "id": "sojine",
+   "bs": "Sojine ljuspice",
+   "en": "Soy flakes",
+   "cat": "dry",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "passata",
+   "bs": "Pasirani paradajz",
+   "en": "Tomato passata",
+   "cat": "can",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "slanutak",
+   "bs": "Slanutak",
+   "en": "Chickpeas, canned",
+   "cat": "can",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "crvenigrah",
+   "bs": "Crveni grah",
+   "en": "Red beans, canned",
+   "cat": "can",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "kukuruz",
+   "bs": "Kukuruz šećerac",
+   "en": "Sweetcorn, canned",
+   "cat": "can",
+   "pack": 340,
+   "unit": "g"
+  },
+  {
+   "id": "spinat",
+   "bs": "Špinat",
+   "en": "Spinach, frozen",
+   "cat": "frz",
+   "pack": 450,
+   "unit": "g"
+  },
+  {
+   "id": "bamija",
+   "bs": "Bamija",
+   "en": "Okra, frozen",
+   "cat": "frz",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "boranija",
+   "bs": "Boranija",
+   "en": "Green beans, frozen",
+   "cat": "frz",
+   "pack": 450,
+   "unit": "g"
+  },
+  {
+   "id": "grasak",
+   "bs": "Grašak",
+   "en": "Peas, frozen",
+   "cat": "frz",
+   "pack": 450,
+   "unit": "g"
+  },
+  {
+   "id": "so",
+   "bs": "So",
+   "en": "Salt",
+   "cat": "spc",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "biber",
+   "bs": "Biber",
+   "en": "Black pepper",
+   "cat": "spc",
+   "pack": 50,
+   "unit": "g"
+  },
+  {
+   "id": "aleva",
+   "bs": "Aleva paprika",
+   "en": "Ground paprika",
+   "cat": "spc",
+   "pack": 100,
+   "unit": "g"
+  },
+  {
+   "id": "vegeta",
+   "bs": "Vegeta",
+   "en": "Vegeta seasoning",
+   "cat": "spc",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "soja",
+   "bs": "Soja sos",
+   "en": "Soy sauce",
+   "cat": "spc",
+   "pack": 150,
+   "unit": "ml"
+  },
+  {
+   "id": "puretina",
+   "bs": "Pureća prsa",
+   "en": "Turkey breast",
+   "cat": "meat",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "teletina",
+   "bs": "Teletina bez kosti",
+   "en": "Veal, boneless",
+   "cat": "meat",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "orada",
+   "bs": "Orada",
+   "en": "Sea bream",
+   "cat": "fish",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "brancin",
+   "bs": "Brancin",
+   "en": "Sea bass",
+   "cat": "fish",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "skusa",
+   "bs": "Skuša smrznuta",
+   "en": "Mackerel, frozen",
+   "cat": "fish",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "losos",
+   "bs": "Losos file smrznuti",
+   "en": "Salmon fillet, frozen",
+   "cat": "fish",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "plodovi",
+   "bs": "Morski plodovi mix",
+   "en": "Seafood mix, frozen",
+   "cat": "fish",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "tunavoda",
+   "bs": "Tuna u vlastitom soku",
+   "en": "Tuna in water",
+   "cat": "fish",
+   "pack": 160,
+   "unit": "g"
+  },
+  {
+   "id": "blitva",
+   "bs": "Blitva",
+   "en": "Swiss chard",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "rukola",
+   "bs": "Rukola",
+   "en": "Rocket",
+   "cat": "veg",
+   "pack": 125,
+   "unit": "g"
+  },
+  {
+   "id": "matovilac",
+   "bs": "Matovilac",
+   "en": "Lamb's lettuce",
+   "cat": "veg",
+   "pack": 125,
+   "unit": "g"
+  },
+  {
+   "id": "rotkvice",
+   "bs": "Rotkvice",
+   "en": "Radishes",
+   "cat": "veg",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "celer",
+   "bs": "Celer stabljika",
+   "en": "Celery",
+   "cat": "veg",
+   "pack": 300,
+   "unit": "g"
+  },
+  {
+   "id": "bukovaca",
+   "bs": "Bukovača",
+   "en": "Oyster mushrooms",
+   "cat": "veg",
+   "pack": 300,
+   "unit": "g"
+  },
+  {
+   "id": "zpaprika",
+   "bs": "Zelena paprika",
+   "en": "Green pepper",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "karfiol",
+   "bs": "Karfiol",
+   "en": "Cauliflower",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "prokelj",
+   "bs": "Prokelj smrznuti",
+   "en": "Brussels sprouts, frozen",
+   "cat": "frz",
+   "pack": 450,
+   "unit": "g"
+  },
+  {
+   "id": "spargla",
+   "bs": "Šparoge",
+   "en": "Asparagus",
+   "cat": "veg",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "kefir",
+   "bs": "Kefir",
+   "en": "Kefir",
+   "cat": "dairy",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "integralni",
+   "bs": "Integralni hljeb",
+   "en": "Wholegrain bread",
+   "cat": "bak",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "dvopek",
+   "bs": "Dvopek integralni",
+   "en": "Wholegrain rusks",
+   "cat": "bak",
+   "pack": 200,
+   "unit": "g"
+  },
+  {
+   "id": "suhomeso",
+   "bs": "Suho meso goveđe",
+   "en": "Dried beef",
+   "cat": "meat",
+   "pack": 100,
+   "unit": "g"
+  },
+  {
+   "id": "narandza",
+   "bs": "Narandže",
+   "en": "Oranges",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "kruska",
+   "bs": "Kruške",
+   "en": "Pears",
+   "cat": "veg",
+   "pack": 1000,
+   "unit": "g"
+  },
+  {
+   "id": "jagode",
+   "bs": "Jagode smrznute",
+   "en": "Strawberries, frozen",
+   "cat": "frz",
+   "pack": 400,
+   "unit": "g"
+  },
+  {
+   "id": "kivi",
+   "bs": "Kivi",
+   "en": "Kiwi",
+   "cat": "veg",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "pesto",
+   "bs": "Pesto",
+   "en": "Pesto",
+   "cat": "can",
+   "pack": 190,
+   "unit": "g"
+  },
+  {
+   "id": "parmezan",
+   "bs": "Parmezan ribani",
+   "en": "Parmesan, grated",
+   "cat": "dairy",
+   "pack": 100,
+   "unit": "g"
+  },
+  {
+   "id": "lazanje",
+   "bs": "Kore za lazanje",
+   "en": "Lasagne sheets",
+   "cat": "dry",
+   "pack": 500,
+   "unit": "g"
+  },
+  {
+   "id": "kokos",
+   "bs": "Kokosovo mlijeko",
+   "en": "Coconut milk",
+   "cat": "can",
+   "pack": 400,
+   "unit": "ml"
+  },
+  {
+   "id": "curry",
+   "bs": "Curry začin",
+   "en": "Curry powder",
+   "cat": "spc",
+   "pack": 40,
+   "unit": "g"
+  },
+  {
+   "id": "dumbir",
+   "bs": "Đumbir",
+   "en": "Ginger",
+   "cat": "veg",
+   "pack": 100,
+   "unit": "g"
+  },
+  {
+   "id": "rezanci",
+   "bs": "Rezanci za wok",
+   "en": "Wok noodles",
+   "cat": "dry",
+   "pack": 250,
+   "unit": "g"
+  },
+  {
+   "id": "masline",
+   "bs": "Masline",
+   "en": "Olives",
+   "cat": "can",
+   "pack": 300,
+   "unit": "g"
+  },
+  {
+   "id": "kim",
+   "bs": "Kim (kumin)",
+   "en": "Cumin",
+   "cat": "spc",
+   "pack": 30,
+   "unit": "g"
+  },
+  {
+   "id": "origano",
+   "bs": "Origano",
+   "en": "Oregano",
+   "cat": "spc",
+   "pack": 10,
+   "unit": "g"
+  }
+ ],
+ "stores": [
+  {
+   "id": "bingo",
+   "n": "Bingo",
+   "url": "https://bingoshop.ba"
+  },
+  {
+   "id": "konzum",
+   "n": "Konzum",
+   "url": "https://www.konzumshop.ba"
+  },
+  {
+   "id": "mercator",
+   "n": "Mercator",
+   "url": "https://www.mercator.ba/online-kupovina"
+  },
+  {
+   "id": "amko",
+   "n": "Amko",
+   "url": "https://amko.com.ba"
+  },
+  {
+   "id": "crvenajabuka",
+   "n": "Crvena jabuka",
+   "url": ""
+  },
+  {
+   "id": "robot",
+   "n": "Robot",
+   "url": "https://robot.ba"
+  },
+  {
+   "id": "penny",
+   "n": "Penny",
+   "url": "https://pennymarket.ba"
+  },
+  {
+   "id": "hose",
+   "n": "Hoše",
+   "url": ""
+  },
+  {
+   "id": "tropic",
+   "n": "Tropic",
+   "url": ""
+  },
+  {
+   "id": "kort",
+   "n": "Kort",
+   "url": ""
+  },
+  {
+   "id": "mega",
+   "n": "Mega Diskont",
+   "url": ""
+  }
+ ]
+}

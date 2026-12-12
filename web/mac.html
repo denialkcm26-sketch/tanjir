@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanjir · device preview</title>
+<meta name="claude:search" content="A preview page that shows the Tanjir meal planner inside a Mac window, an iPad in portrait or landscape, or an iPhone frame, at real size scaled to fit the screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0f1411;color:#eef3ec;font:15px/1.5 Archivo,system-ui,sans-serif;padding:20px 16px 40px}
+h1{font-weight:900;text-transform:uppercase;font-size:clamp(24px,4vw,34px);margin:0 0 4px;letter-spacing:-.01em}
+p{margin:0 0 16px;color:#a3afa5}
+a{color:#93d36b}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.bar button,.bar a{min-height:40px;padding:8px 16px;border-radius:999px;border:0;background:#27312a;color:#eef3ec;font:600 14px Archivo,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.bar button[aria-pressed=true]{background:#93d36b;color:#13210d}
+.mac{border-radius:12px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);background:#1c241f;max-width:1400px}
+.tb{height:36px;background:#2a2f2c;display:flex;align-items:center;gap:8px;padding:0 14px;position:relative}
+.tb i{width:12px;height:12px;border-radius:99px;display:block}.tb i:nth-child(1){background:#ff5f57}.tb i:nth-child(2){background:#febc2e}.tb i:nth-child(3){background:#28c840}
+.tb span{position:absolute;left:0;right:0;text-align:center;font-size:13px;color:#c9cfca;pointer-events:none}
+.view{position:relative;overflow:hidden}
+.view iframe{border:0;transform-origin:0 0;display:block;background:#1c241f}
+.phone{width:min(100%,330px);margin:0 auto;border-radius:48px;padding:10px;background:#3b5a46;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.phone .view{border-radius:38px}
+.pad{margin:0 auto;border-radius:36px;padding:16px;background:#2a2f2c;box-shadow:0 30px 80px rgba(0,0,0,.6);width:fit-content;max-width:100%}.pad .view{border-radius:18px}
+.hide{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<h1>Tanjir on your devices</h1>
+<p>See the Mac, iPad and iPhone layouts at their real size, scaled to fit. It uses the same saved plan, pantry and prices as the app. <a href="index.html">Back to the app</a></p>
+<div class="bar"><button data-dev="mac" aria-pressed="true">Mac window</button><button data-dev="ipp" aria-pressed="false">iPad portrait</button><button data-dev="ipl" aria-pressed="false">iPad landscape</button><button data-dev="ph" aria-pressed="false">iPhone</button></div>
+<div class="mac" id="mac"><div class="tb"><i></i><i></i><i></i><span>Tanjir</span></div><div class="view" id="mv"><iframe id="mf" src="index.html#plan" title="Tanjir desktop preview" width="1400" height="880"></iframe></div></div>
+<div class="pad hide" id="ipad"><div class="view" id="iv"><iframe id="if" src="index.html#plan" title="Tanjir iPad preview" width="820" height="1180"></iframe></div></div>
+<div class="phone hide" id="ph"><div class="view" id="pv"><iframe id="pf" src="index.html#plan" title="Tanjir iPhone preview" width="390" height="844"></iframe></div></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+let dev='mac';
+const fit=(box,frame,w,h,maxW)=>{frame.width=w;frame.height=h;const s=Math.min(1,maxW/w);frame.style.transform=`scale(${s})`;box.style.width=w*s+'px';box.style.height=h*s+'px'};
+const draw=()=>{const W=document.body.clientWidth-32;
+  if(dev==='mac'){$('mv').style.width='';fit($('mv'),$('mf'),1400,880,$('mac').clientWidth);$('mv').style.width=''}
+  if(dev==='ipp')fit($('iv'),$('if'),820,1180,Math.min(W-32,520));
+  if(dev==='ipl')fit($('iv'),$('if'),1180,820,W-32);
+  if(dev==='ph')fit($('pv'),$('pf'),390,844,Math.min(W,330)-20)};
+const set=d=>{dev=d;$('mac').classList.toggle('hide',d!=='mac');$('ipad').classList.toggle('hide',!(d==='ipp'||d==='ipl'));$('ph').classList.toggle('hide',d!=='ph');
+  document.querySelectorAll('[data-dev]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.dev===d));draw()};
+document.querySelectorAll('[data-dev]').forEach(b=>b.addEventListener('click',()=>set(b.dataset.dev)));
+const ro=new ResizeObserver(draw);ro.observe(document.body);draw();
+}
+</script>
+</body>
+</html>

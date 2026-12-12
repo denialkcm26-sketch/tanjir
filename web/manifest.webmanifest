@@ -1,0 +1,29 @@
+{
+ "name": "Tanjir meal planner",
+ "short_name": "Tanjir",
+ "description": "Weekly meal plans and priced shopping lists for Bosnian supermarkets.",
+ "start_url": "./index.html#plan",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1c241f",
+ "theme_color": "#1c241f",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "orientation": "any"
+}

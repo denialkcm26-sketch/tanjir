@@ -1,0 +1,77 @@
+{
+  "korpa": {
+    "enabled": true,
+    "delayMs": 1500,
+    "maxShopsPerChain": 2,
+    "cities": [
+      "sarajevo",
+      "vogosca",
+      "mostar",
+      "banja-luka",
+      "tuzla",
+      "zenica",
+      "doboj",
+      "prijedor",
+      "bijeljina"
+    ],
+    "chains": {
+      "amko": "amko",
+      "bingo": "\\bbingo\\b",
+      "konzum": "konzum",
+      "mercator": "mercator",
+      "robot": "\\brobot\\b",
+      "hose": "ho[sš]e",
+      "tropic": "tropic",
+      "kort": "\\bkort\\b",
+      "mega": "mega diskont",
+      "penny": "penny",
+      "crvenajabuka": "crvena jabuka",
+      "djuric": "đuri[cć]|djuri[cć]"
+    }
+  },
+  "shops": [
+    {
+      "store": "bingo",
+      "enabled": true,
+      "delayMs": 1500,
+      "search": "https://bingoshop.ba/pretraga?keywords={q}",
+      "note": "Experimental: reads schema.org Product data on the search page."
+    },
+    {
+      "store": "konzum",
+      "enabled": false,
+      "delayMs": 1500,
+      "search": "https://www.konzumshop.ba/pretraga?q={q}",
+      "note": "Set enabled to true once you've confirmed the search address in your browser."
+    },
+    {
+      "store": "mercator",
+      "enabled": false,
+      "delayMs": 1500,
+      "search": "https://www.mercator.ba/online-kupovina?search={q}",
+      "note": "Unconfirmed address."
+    },
+    {
+      "store": "robot",
+      "enabled": false,
+      "delayMs": 1500,
+      "search": "https://robot.ba/?s={q}",
+      "note": "robot.ba mostly shows flyers, not a product shop."
+    },
+    {
+      "store": "penny",
+      "enabled": false,
+      "delayMs": 1500,
+      "search": "https://pennymarket.ba/?s={q}",
+      "note": "Unconfirmed address."
+    }
+  ],
+  "searchTerms": {
+    "file": "pileći file",
+    "mlijeko": "mlijeko 2,8",
+    "ulje": "suncokretovo ulje",
+    "brasno": "brašno tip 500",
+    "secer": "šećer",
+    "passata": "pasirani paradajz"
+  }
+}

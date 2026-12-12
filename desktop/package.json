@@ -1,0 +1,27 @@
+{
+  "name": "tanjir",
+  "productName": "Tanjir",
+  "version": "1.0.0",
+  "description": "Meal plans and priced shopping lists for Bosnian supermarkets",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "copy": "node copy.mjs",
+    "start": "npm run copy && electron .",
+    "dist": "npm run copy && electron-builder --mac dmg",
+    "dist:universal": "npm run copy && electron-builder --mac dmg --universal",
+    "dist:win": "npm run copy && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "ba.tanjir.app",
+    "productName": "Tanjir",
+    "files": ["main.js", "preload.js", "app/**", "scraper/**"],
+    "mac": { "category": "public.app-category.food-and-drink", "icon": "build/icon.png", "target": ["dmg"] },
+    "dmg": { "title": "Tanjir" },
+    "win": { "icon": "build/icon.png" }
+  }
+}
