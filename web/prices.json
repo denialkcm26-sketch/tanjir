@@ -1,0 +1,28 @@
+{
+ "generated": "2026-12-12T00:42:31.727Z",
+ "source": "Tanjir scraper: bingo",
+ "prices": {
+  "bingo": {}
+ },
+ "notes": [
+  "korpa sarajevo/market: 403 https://korpa.ba/sarajevo/market",
+  "korpa sarajevo/trgovine: 403 https://korpa.ba/sarajevo/trgovine",
+  "korpa vogosca/market: 403 https://korpa.ba/vogosca/market",
+  "korpa vogosca/trgovine: 403 https://korpa.ba/vogosca/trgovine",
+  "korpa mostar/market: 403 https://korpa.ba/mostar/market",
+  "korpa mostar/trgovine: 403 https://korpa.ba/mostar/trgovine",
+  "korpa banja-luka/market: 403 https://korpa.ba/banja-luka/market",
+  "korpa banja-luka/trgovine: 403 https://korpa.ba/banja-luka/trgovine",
+  "korpa tuzla/market: 403 https://korpa.ba/tuzla/market",
+  "korpa tuzla/trgovine: 403 https://korpa.ba/tuzla/trgovine",
+  "korpa zenica/market: 403 https://korpa.ba/zenica/market",
+  "korpa zenica/trgovine: 403 https://korpa.ba/zenica/trgovine",
+  "korpa doboj/market: 403 https://korpa.ba/doboj/market",
+  "korpa doboj/trgovine: 403 https://korpa.ba/doboj/trgovine",
+  "korpa prijedor/market: 403 https://korpa.ba/prijedor/market",
+  "korpa prijedor/trgovine: 403 https://korpa.ba/prijedor/trgovine",
+  "korpa bijeljina/market: 403 https://korpa.ba/bijeljina/market",
+  "korpa bijeljina/trgovine: 403 https://korpa.ba/bijeljina/trgovine",
+  "bingo web shop: 0 matched"
+ ]
+}
