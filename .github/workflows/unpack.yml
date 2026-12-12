@@ -1,0 +1,29 @@
+# Upload Tanjir.zip to the repository (Add file → Upload files) and this unpacks it,
+# replaces the app files, and republishes the site.
+name: Unpack Tanjir.zip
+on:
+  push:
+    paths: ["Tanjir.zip"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack
+        run: |
+          test -f Tanjir.zip || { echo "No Tanjir.zip"; exit 0; }
+          rm -rf /tmp/u && mkdir /tmp/u && unzip -q Tanjir.zip -d /tmp/u
+          SRC=/tmp/u; [ -d /tmp/u/tanjir ] && SRC=/tmp/u/tanjir
+          rsync -a --exclude '.github' --exclude 'node_modules' "$SRC"/ ./
+          git rm -q --cached Tanjir.zip; rm -f Tanjir.zip
+          git config user.name "tanjir-bot"
+          git config user.email "tanjir-bot@users.noreply.github.com"
+          git add -A && git commit -m "Update Tanjir from Tanjir.zip" || echo "No changes"
+          git push
+      - name: Publish the site
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run prices.yml --ref main
